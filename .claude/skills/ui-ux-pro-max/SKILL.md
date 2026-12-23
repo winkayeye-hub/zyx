@@ -69,8 +69,10 @@ This skill handles UI/UX design intelligence and implementation guidance. It doe
 Extract from the user request:
 - **Product type**: SaaS, e-commerce, portfolio, dashboard, entertainment, tool, productivity, or hybrid
 - **Target audience & context**: age group, usage context (commute, leisure, work)
-- **Style keywords**: playful, vibrant, minimal, dark mode, content-first, immersive, etc.
+- **Style keywords**: playful, vibrant, minimal, dark mode, Glassmorphism, content-first, immersive, etc.
 - **Stack**: detect from the project — check `package.json` deps (react/next/vue/svelte/nuxt/@angular), `pubspec.yaml` (Flutter), `*.xcodeproj`/`Package.swift` (SwiftUI), `composer.json` (Laravel), or React Native markers (`app.json` + `react-native` dep). If nothing is detectable and stack guidance matters, ask the user. **Never assume a stack** — a hardcoded default silently misroutes every recommendation.
+
+Glassmorphism is a selectable appearance: use frosted, translucent surfaces, restrained backdrop blur, subtle borders, and layered depth. Preserve 4.5:1 text contrast and visible focus, and avoid blur behind dense text or critical controls; favor cards, navigation, and overlays.
 
 ### Step 2: Generate Design System (REQUIRED for new pages/projects)
 

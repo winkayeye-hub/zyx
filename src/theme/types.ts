@@ -28,8 +28,8 @@ export type LyricLook = 'glow' | 'karaoke' | 'bounce' | 'space';
 export type PlayerLook = 'classic' | 'vinyl' | 'halo'; // halo: small cover with the time as a ring around it (HaloPlayer)
 // What the Halo player lies on: the cover's colours, the Dot / Material / Pop looks, or plain black / white
 export type HaloBg = 'album' | 'dot' | 'material' | 'pop' | 'black' | 'white';
-// Look of the whole app: glass (blur, the original ZYX look) or pop (neo-brutalism: flat colours, thick outlines, no blur)
-export type UiStyle = 'glass' | 'pop' | 'dot' | 'material'; // dot, material: flat styles (theme/skin.ts)
+// App-wide appearance: glass is Glassmorphism; Pop is neo-brutalism; Dot and Material are flat styles.
+export type UiStyle = 'glass' | 'pop' | 'dot' | 'material'; // Theme Studio: Glassmorphism, Pop, Dot, Material
 
 import type { AccentId } from './accents';
 import type { Language } from '../i18n/strings';
@@ -52,10 +52,10 @@ export interface Theme {
   // color: màu nền của bộ màu (tính tự động). uri: file ảnh/video ('' = chưa có). dim: độ tối phủ lên ảnh/video cho dễ đọc chữ (0..0.8)
   background: { type: BackgroundType; color: string; uri: string; dim: number };
   colors: Palette; // tính tự động từ preset, không tự sửa
-  style: UiStyle; // Theme Studio → Default (glass) / Pop
+  style: UiStyle; // Theme Studio → Glassmorphism (glass) / Pop / Dot / Material
   pop: PopSettings; // Pop's own theme + look options (glass keeps preset / glass / effects)
   material: { dark: boolean; accent: AccentId }; // Material's own light / dark and seed colour
-  dot: { dark: boolean }; // Dot's own light / dark, not tied to the Default themes (11/12)
+  dot: { dark: boolean }; // Dot's own light / dark, not tied to the Glassmorphism themes (11/12)
   glass: { blur: number; material?: GlassMaterial; neon?: string; lens?: boolean; rim?: boolean; cardsIos?: boolean; cardLook?: LensMaterial };
   // Liquid (iOS): iOS glass only on floating controls (dock, mini player, Live/Song/Feed, top buttons); cards in pages use
   // cardLook (a Skia look) so the iOS glass can see them through itself. cardsIos: iOS glass on the cards too (06/12)

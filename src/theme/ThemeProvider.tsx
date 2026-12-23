@@ -254,7 +254,7 @@ interface ThemeContextValue {
   setGlassCardLook: (m: LensMaterial) => void;
   setButtonShape: (s: 'square' | 'round') => void;
   setGlassNeon: (c: string) => void; // màu đèn neon ('' = màu nhấn theme)
-  setStyle: (s: Theme['style']) => void; // Glass or Pop
+  setStyle: (s: Theme['style']) => void; // Glassmorphism, Pop, Dot, or Material
   setPop: (patch: Partial<PopSettings>) => void; // Pop theme / look options
   setDotDark: (dark: boolean) => void; // Dot: light or dark
   setMaterial: (patch: Partial<Theme['material']>) => void; // Material: light / dark, seed colour

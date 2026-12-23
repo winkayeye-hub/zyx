@@ -1,10 +1,10 @@
 {
   "expo": {
-    "name": "Zyx",
+    "name": "Rayzile",
     "slug": "zyx",
     "version": "1.4.0",
     "orientation": "default",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/rayzile-app-icon.png",
     "userInterfaceStyle": "automatic",
     "ios": {
       "supportsTablet": false,
@@ -24,9 +24,9 @@
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#F2E7C9",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
+        "backgroundColor": "#000000",
+        "foregroundImage": "./assets/android-rayzile-foreground.png",
+        "monochromeImage": "./assets/android-rayzile-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
       "package": "com.henrywizzrd.zyx",

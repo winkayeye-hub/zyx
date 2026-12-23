@@ -97,7 +97,7 @@ function useVersionText(): string {
 }
 
 // Settings, grouped like the approved 27/11 mockup: Appearance / Playback / Account / Help.
-// Dock options moved to their own page (DockSettingsScreen); Glass vs Pop is chosen in Theme Studio.
+// Dock options moved to their own page (DockSettingsScreen); Glassmorphism vs Pop is chosen in Theme Studio.
 // asPage (08/12): opened from the account drawer as a page — it slides in, has a back button, and a swipe from the
 // left edge goes back (like every page)
 export function SettingsScreen({ asPage = false }: { asPage?: boolean }) {

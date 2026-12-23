@@ -196,7 +196,7 @@ export function ThemeStudioScreen() {
       >
         <PageHeader title={t('studio.title')} />
 
-        {/* Default (glass) or Pop: each side has its own themes and options, and remembers them */}
+        {/* Glassmorphism or Pop: each side has its own themes and options, and remembers them */}
         <KindSwitch />
 
         {theme.style === 'pop' ? (
@@ -204,7 +204,7 @@ export function ThemeStudioScreen() {
         ) : theme.style === 'dot' ? (
           // Dot has its own light / dark and nothing else to pick: no background, no glass, one red accent
           <View style={{ marginTop: 18 }}>
-            <Row title="Dark" hint="Dot keeps its own light or dark look, apart from the Default themes" right={<Toggle value={theme.dot.dark} onChange={setDotDark} />} />
+            <Row title="Dark" hint="Dot keeps its own light or dark look, apart from the Glassmorphism themes" right={<Toggle value={theme.dot.dark} onChange={setDotDark} />} />
           </View>
         ) : theme.style === 'material' ? (
           // Material is its own theme too: light or dark, and one colour the whole palette grows from
@@ -520,6 +520,9 @@ function KindSwitch() {
         haptic="select"
         key={kind}
         onPress={() => setStyle(kind)}
+        accessibilityRole="radio"
+        accessibilityState={{ selected: on }}
+        accessibilityLabel={label}
         style={[
           { flex: 1, alignItems: 'center', paddingVertical: 12, borderRadius: 12, borderCurve: 'continuous' },
           on && { backgroundColor: accent },
@@ -534,13 +537,13 @@ function KindSwitch() {
     <>
       <View style={[{ flexDirection: 'row', gap: 4, padding: 4, marginTop: 18, borderRadius: 16, borderCurve: 'continuous' }]}>
         <FrostFill radius={16} />
-        {item('glass', t('studio.kind.default'))}
+        {item('glass', t('studio.kind.glassmorphism'))}
         {item('pop', t('studio.kind.pop'))}
         {item('dot', 'Dot')}
         {item('material', 'Material')}
       </View>
       <Text style={{ color: textSecondary, fontSize: 13, marginTop: 8, marginHorizontal: 2, lineHeight: 18 }}>
-        {t(pop ? 'studio.kindHint.pop' : 'studio.kindHint.default')}
+        {t(pop ? 'studio.kindHint.pop' : 'studio.kindHint.glassmorphism')}
       </Text>
     </>
   );
